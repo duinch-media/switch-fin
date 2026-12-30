@@ -1,0 +1,11 @@
+# Pre-existing upstream false positives & historical upstream public client key
+# (Scoped strictly by commit SHA + file + rule + line so any new leaks are still blocked)
+
+# French i18n UI hint label (false positive)
+0035d6bdd6da7a2c56992c77d2eee0b6e31d07bd:resources/i18n/fr/hints.json:generic-api-key:17
+
+# Upstream README demo guest account example
+aa2256b7c18e6bb8daafb96750159743fdbe3970:README.md:generic-api-key:56
+
+# Upstream dragonflylee/switchfin historical GA telemetry client key (2023-06-17, not owned by this fork)
+846fbd2870905cfe021664233bfa0258a7ed46e5:app/src/api/analytics.cpp:generic-api-key:9
