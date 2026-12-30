@@ -41,4 +41,5 @@ arr_config.json
 *.jks
 *.keystore
 service-account*.json
+credentials.json
 health.json
